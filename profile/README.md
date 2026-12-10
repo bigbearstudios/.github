@@ -8,9 +8,13 @@
 - [AuroraSnow](https://github.com/bigbearstudios/aurora-snow-ruby) - API library for Ruby on Rails
 - [BBServices](https://github.com/bigbearstudios/bbservices-ruby) - Service object library for ruby
 
+## JavaScript
+
+- [AuroraSnow](https://github.com/bigbearstudios/aurora-snow-js) - JavaScript based handler for the Aurora Snow Ruby library
+
 ## BBUnity
 
-BBUnity is a set of C# based libraries for the games engine Unity. They are kept under a seperate organization: [Big Bear Studios - Unity](https://github.com/bigbearstudios-unity) but are all part of the the BBS offering: 
+BBUnity is a set of C# based libraries for the Unity games engine. These libraries are no longer maintained due to BBUnity under-going a massive internal refactor but still available as archived projects:
 
 - [BBUnity Core](https://github.com/bigbearstudios-unity/core) - The core library with helpers / base classes which power the other libraries
 - [BBUnity Core2d](https://github.com/bigbearstudios-unity/core2d) - The core library with helpers for 2D environments
