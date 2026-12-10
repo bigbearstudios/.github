@@ -1,6 +1,6 @@
 # Big Bear Studios
 
-[Big Bear Studios](https://bigbearstudios.co.uk/) is a games development company based in the North-east of England and is the creator of the following Libraries: 
+[Big Bear Studios](https://bigbearstudios.co.uk/) is a games development company based in the North-east of England and is the creator of the following Libraries.
 
 ## Ruby
 
