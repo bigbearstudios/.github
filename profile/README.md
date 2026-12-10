@@ -14,7 +14,7 @@
 
 ## BBUnity
 
-BBUnity is a set of C# based libraries for the Unity games engine. These libraries are no longer maintained due to BBUnity under-going a massive internal refactor but still available as archived projects:
+BBUnity is a set of C#-based libraries for the Unity game engine. These libraries are no longer maintained due to BBUnity undergoing a massive internal refactor, but they remain available as archived projects:
 
 - [BBUnity Core](https://github.com/bigbearstudios-unity/core) - The core library with helpers / base classes which power the other libraries
 - [BBUnity Core2d](https://github.com/bigbearstudios-unity/core2d) - The core library with helpers for 2D environments
